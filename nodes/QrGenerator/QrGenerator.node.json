@@ -1,0 +1,15 @@
+{
+  "nodeType": "node",
+  "name": "n8n-component-nodes-element.qrGenerator",
+  "displayName": "QR Generator",
+  "description": "Generate QR Codes from text or URLs",
+  "version": 1,
+  "group": ["transform"],
+  "defaults": {
+    "name": "QR Generator",
+    "color": "#ff6600"
+  },
+  "inputs": ["main"],
+  "outputs": ["main"],
+  "properties": []
+}
